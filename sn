@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SN Luxury Cars | Placement de véhicules en location à Genève</title>
+  <meta name="description" content="SN Luxury Cars place votre véhicule auprès d'agences de location à Genève. Intermédiation, contrats clairs, suivi. Contact : SN.Luxurycars." />
+  <meta name="theme-color" content="#0b0b0f" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top">
+        <span class="brand__mark">SN</span>
+        <span class="brand__text">
+          <strong>SN Luxury Cars</strong>
+          <small>L’art de l’exception automobile</small>
+        </span>
+      </a>
+
+      <nav class="nav__links">
+        <a href="#concept">Concept</a>
+        <a href="#avantages">Avantages</a>
+        <a href="#criteres">Critères</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn--ghost" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="pill">Genève • Placement de véhicules en location</p>
+          <h1>Rentabilisez votre véhicule <span class="gold">sans stress</span>.</h1>
+          <p class="lead">
+            Nous plaçons votre véhicule auprès d’agences de location partenaires.
+            Vous restez propriétaire, nous gérons le placement et le suivi.
+          </p>
+
+          <div class="cta">
+            <a class="btn" href="#contact">Demander une estimation</a>
+            <a class="btn btn--ghost" href="https://instagram.com/sn.luxurycars" target="_blank" rel="noreferrer">
+              Instagram : SN.Luxurycars
+            </a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <strong>Intermédiaire</strong>
+              <span>Placement & suivi</span>
+            </div>
+            <div class="stat">
+              <strong>20%</strong>
+              <span>Commission sur revenus</span>
+            </div>
+            <div class="stat">
+              <strong>Cadre clair</strong>
+              <span>Contrats & annexes</span>
+            </div>
+          </div>
+
+          <p class="note">
+            *SN Luxury Cars agit comme intermédiaire de placement. Les locations sont opérées par les agences partenaires.
+          </p>
+        </div>
+
+        <div class="hero__card">
+          <div class="card">
+            <h3>Pour les propriétaires</h3>
+            <ul>
+              <li>Placement auprès d’agences fiables</li>
+              <li>Process simple & transparent</li>
+              <li>Suivi et documents cadrés</li>
+            </ul>
+            <hr />
+            <h3>Pour les agences</h3>
+            <ul>
+              <li>Véhicules additionnels disponibles</li>
+              <li>Interlocuteur unique</li>
+              <li>Partenariat flexible</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="concept" class="section">
+      <div class="container">
+        <h2>Comment ça marche</h2>
+        <div class="steps">
+          <div class="step">
+            <span class="step__n">01</span>
+            <h3>Analyse du véhicule</h3>
+            <p>Critères, documents, photos d’état. On valide la compatibilité avec les agences.</p>
+          </div>
+          <div class="step">
+            <span class="step__n">02</span>
+            <h3>Mandat & dossier</h3>
+            <p>Contrat clair + annexe photos pour sécuriser la mise à disposition.</p>
+          </div>
+          <div class="step">
+            <span class="step__n">03</span>
+            <h3>Placement en agence</h3>
+            <p>Nous proposons le véhicule aux partenaires et assurons le suivi de placement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="avantages" class="section section--alt">
+      <div class="container">
+        <h2>Pourquoi SN Luxury Cars</h2>
+        <div class="grid2">
+          <div class="box">
+            <h3>Propriétaires</h3>
+            <ul class="checks">
+              <li>Process simple, zéro stress</li>
+              <li>Documents cadrés & transparents</li>
+              <li>Commission uniquement si le véhicule est loué</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Agences</h3>
+            <ul class="checks">
+              <li>Augmentation rapide de la flotte</li>
+              <li>Interlocuteur unique (propriétaire géré)</li>
+              <li>Cadre contractuel clair</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="criteres" class="section">
+      <div class="container">
+        <h2>Critères véhicules</h2>
+        <p class="muted">Pour rester rentable et éviter les litiges, nous sélectionnons des véhicules adaptés.</p>
+
+        <div class="grid3">
+          <div class="box">
+            <h3>État</h3>
+            <ul class="bullets">
+              <li>Très bon à excellent</li>
+              <li>Entretien à jour</li>
+              <li>Pas de voyants / gros dégâts</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Profil</h3>
+            <ul class="bullets">
+              <li>Premium / récent recommandé</li>
+              <li>Demande réelle à Genève</li>
+              <li>Documents disponibles</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Exemples</h3>
+            <ul class="bullets">
+              <li>Audi • BMW • Mercedes • Tesla</li>
+              <li>SUV premium • berlines</li>
+              <li>Autres sur étude</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Commission SN Luxury Cars :</strong> 20% des revenus générés par la location (selon mandat).
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section--alt">
+      <div class="container">
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details>
+            <summary>Est-ce que je reste propriétaire du véhicule ?</summary>
+            <p>Oui. SN Luxury Cars agit comme intermédiaire de placement. Vous restez propriétaire.</p>
+          </details>
+          <details>
+            <summary>Quand paye-t-on la commission ?</summary>
+            <p>Uniquement lorsque le véhicule génère des revenus de location, selon les modalités du mandat.</p>
+          </details>
+          <details>
+            <summary>Qui gère la location ?</summary>
+            <p>Les agences partenaires gèrent la location (contrats, restitution, exploitation).</p>
+          </details>
+          <details>
+            <summary>Quels documents faut-il ?</summary>
+            <p>Immatriculation, assurance, entretien, et photos d’état (annexe).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="muted">Dis-moi ton véhicule (marque/modèle/année/km) + 3 photos, et je te réponds rapidement.</p>
+
+        <div class="contact">
+          <a class="btn" href="https://instagram.com/sn.luxurycars" target="_blank" rel="noreferrer">DM Instagram : SN.Luxurycars</a>
+          <a class="btn btn--ghost" href="mailto:contact@snluxurycars.ch">contact@snluxurycars.ch</a>
+          <a class="btn btn--ghost" href="tel:+41XXXXXXXXX">+41 XX XXX XX XX</a>
+        </div>
+
+        <p class="note">
+          Remplace l’email et le téléphone par les tiens. Si tu n’as pas encore de domaine, garde l’email Gmail pro.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong>SN Luxury Cars</strong><br/>
+        <span class="muted">Genève • Placement de véhicules</span>
+      </div>
+      <div class="footer__links">
+        <a href="#" onclick="alert('Ajoute ici tes mentions légales (raison sociale, adresse, email).'); return false;">Mentions légales</a>
+        <a href="#" onclick="alert('Ajoute ici une courte politique de confidentialité.'); return false;">Confidentialité</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
+
+:root{
+  --bg:#0b0b0f;
+  --bg2:#101018;
+  --txt:#f4f4f6;
+  --muted:#b7b7c3;
+  --gold:#d4af37;
+  --card:#141421;
+  --line:rgba(255,255,255,.10);
+  --shadow: 0 18px 60px rgba(0,0,0,.55);
+  --radius:18px;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial; background:var(--bg); color:var(--txt);}
+a{color:inherit;text-decoration:none}
+.container{width:min(1100px,92vw); margin:0 auto;}
+
+.nav{
+  position:sticky; top:0; z-index:50;
+  background:rgba(11,11,15,.75);
+  backdrop-filter: blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav__inner{display:flex; align-items:center; justify-content:space-between; padding:14px 0;}
+.brand{display:flex; gap:12px; align-items:center;}
+.brand__mark{
+  width:44px;height:44px;border-radius:12px;
+  display:grid; place-items:center;
+  border:1px solid rgba(212,175,55,.35);
+  background:linear-gradient(180deg, rgba(212,175,55,.20), rgba(212,175,55,.05));
+  font-weight:800; letter-spacing:.5px;
+}
+.brand__text small{display:block; color:var(--muted); margin-top:2px; font-size:12px}
+
+.nav__links{display:flex; gap:18px; align-items:center;}
+.nav__links a{color:var(--muted); font-size:14px}
+.nav__links a:hover{color:var(--txt)}
+
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:12px 14px; border-radius:14px;
+  border:1px solid rgba(212,175,55,.35);
+  background:linear-gradient(180deg, rgba(212,175,55,.30), rgba(212,175,55,.12));
+  box-shadow: 0 10px 30px rgba(212,175,55,.12);
+  font-weight:650;
+}
+.btn--ghost{
+  background:transparent;
+  border:1px solid var(--line);
+  color:var(--txt);
+  box-shadow:none;
+}
+.btn:hover{transform:translateY(-1px)}
+
+.hero{padding:62px 0 22px; border-bottom:1px solid var(--line); background:radial-gradient(1000px 500px at 20% 0%, rgba(212,175,55,.14), transparent 60%);}
+.hero__grid{display:grid; grid-template-columns: 1.25fr .9fr; gap:28px; align-items:start;}
+.pill{display:inline-block; color:var(--muted); border:1px solid var(--line); padding:8px 10px; border-radius:999px; font-size:13px; margin:0 0 14px}
+h1{font-size:44px; line-height:1.05; margin:0 0 14px;}
+.gold{color:var(--gold)}
+.lead{color:var(--muted); font-size:18px; line-height:1.55; margin:0 0 18px}
+.cta{display:flex; gap:12px; flex-wrap:wrap; margin:12px 0 18px}
+.hero__stats{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:14px}
+.stat{border:1px solid var(--line); background:rgba(255,255,255,.02); padding:12px; border-radius:14px}
+.stat strong{display:block}
+.stat span{color:var(--muted); font-size:13px}
+.note{color:var(--muted); font-size:12px; line-height:1.5; margin-top:14px}
+
+.hero__card .card{
+  border:1px solid var(--line);
+  background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));
+  border-radius:var(--radius);
+  padding:18px;
+  box-shadow: var(--shadow);
+}
+.card h3{margin:0 0 10px}
+.card ul{margin:0 0 12px; padding-left:18px; color:var(--muted)}
+.card hr{border:none; border-top:1px solid var(--line); margin:14px 0}
+
+.section{padding:54px 0}
+.section--alt{background:var(--bg2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+h2{margin:0 0 14px; font-size:28px}
+.muted{color:var(--muted); margin-top:0}
+
+.steps{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:16px}
+.step{border:1px solid var(--line); background:rgba(255,255,255,.02); border-radius:var(--radius); padding:16px}
+.step__n{color:var(--gold); font-weight:800}
+.step h3{margin:8px 0 8px}
+.step p{margin:0; color:var(--muted); line-height:1.55}
+
+.grid2{display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:16px}
+.grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:16px}
+.box{border:1px solid var(--line); background:rgba(255,255,255,.02); border-radius:var(--radius); padding:16px}
+.checks, .bullets{margin:0; padding-left:18px; color:var(--muted); line-height:1.6}
+
+.callout{
+  margin-top:16px;
+  border:1px solid rgba(212,175,55,.30);
+  background:rgba(212,175,55,.08);
+  padding:14px;
+  border-radius:var(--radius);
+}
+
+.faq details{
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.02);
+  border-radius:14px;
+  padding:12px 14px;
+  margin:10px 0;
+}
+.faq summary{cursor:pointer; font-weight:650}
+.faq p{color:var(--muted); line-height:1.55}
+
+.contact{display:flex; gap:12px; flex-wrap:wrap; margin-top:14px}
+
+.footer{padding:22px 0; border-top:1px solid var(--line); background:#08080c;}
+.footer__inner{display:flex; justify-content:space-between; align-items:center; gap:16px}
+.footer__links{display:flex; gap:14px; color:var(--muted); font-size:14px}
+.footer__links a:hover{color:var(--txt)}
+
+@media (max-width: 900px){
+  .hero__grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .grid2{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr}
+  h1{font-size:38px}
+  .nav__links{display:none}
+}
